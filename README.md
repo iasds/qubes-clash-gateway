@@ -296,7 +296,6 @@ If empty, reload: `sudo bash /rw/config/clash/nftables-proxy.sh`
 ## Community
 
 [Qubes OS Chinese Community](https://t.me/qubeszh) — Telegram group.
-If you like this project, [buy the developer a coffee ☕](https://t.me/calalaq) or support with LLM tokens!
 
 ## Contributing
 
